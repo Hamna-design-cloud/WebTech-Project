@@ -1,0 +1,115 @@
+:root {
+  --primary-red: #991d20;
+  --bg-light: #f4f7f6;
+  --white: #ffffff;
+  --text-dark: #2d3436;
+}
+
+.admin-wrapper {
+  background-color: var(--bg-light);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Styling */
+.admin-navbar {
+  background: var(--white);
+  padding: 0 40px;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary-red);
+  letter-spacing: 1px;
+}
+
+.admin-logo span { color: #333; }
+.admin-logo small { font-size: 12px; background: #eee; padding: 2px 8px; border-radius: 4px; margin-left: 10px; }
+
+.admin-nav-links button {
+  background: none;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  font-weight: 600;
+  color: #636e72;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.admin-nav-links button.active {
+  background: var(--primary-red);
+  color: white;
+}
+
+.admin-logout {
+  color: #d63031 !important;
+  border: 1px solid #fab1a0 !important;
+}
+
+/* Main Content Layout */
+.admin-main { padding: 40px; max-width: 1200px; margin: 0 auto; }
+
+.admin-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.admin-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f1f1f1;
+  padding-bottom: 15px;
+}
+
+/* Table Styling */
+.table-responsive { overflow-x: auto; }
+.modern-table { width: 100%; border-collapse: collapse; text-align: left; }
+.modern-table th {
+  padding: 15px;
+  background: #f8f9fa;
+  color: #636e72;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.modern-table td { padding: 18px 15px; border-bottom: 1px solid #f1f1f1; color: var(--text-dark); }
+.badge-reg { background: #e1705522; color: #e17055; padding: 4px 10px; border-radius: 4px; font-weight: bold; }
+.btn-clear { background: #fee; color: #d63031; border: 1px solid #ff7675; padding: 8px 16px; border-radius: 6px; cursor: pointer; }
+
+/* Config Grid */
+.config-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.config-box { background: white; padding: 20px; border-radius: 12px; border-top: 4px solid var(--primary-red); box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+.config-box-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.config-inputs { display: flex; gap: 15px; }
+.input-field { flex: 1; }
+.input-field label { display: block; font-size: 11px; margin-bottom: 5px; color: #aaa; }
+.input-field input { width: 80%; padding: 8px; border: 1px solid #ddd; border-radius: 5px; }
+
+/* Add Question Form */
+.modern-form { display: flex; flex-direction: column; gap: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; }
+.modern-form input, .modern-form textarea, .modern-form select {
+  padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 15px; width: 100%;
+}
+.options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.btn-submit-q { background: var(--primary-red); color: white; border: none; padding: 15px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px; margin-top: 10px; }
+
+/* Animations */
+.anim-fade-in { animation: fadeIn 0.5s ease-in-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

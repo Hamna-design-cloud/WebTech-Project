@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+:root {
+  --neon-red: #ff0000;
+  --dark-red: #991d20;
+  --cyber-black: #140f0f;
+}
+
+/* --- CRAZY SPLASH SCREEN --- */
+.splash-container {
+  background: var(--cyber-black);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.crazy-loader {
+  display: flex;
+  gap: 10px;
+}
+
+.letter {
+  font-size: 5rem;
+  font-weight: 900;
+  color: var(--neon-red);
+  text-shadow: 0 0 20px var(--neon-red);
+  display: inline-block;
+  animation: bounceLetters 0.8s infinite alternate;
+}
+
+.letter:nth-child(2) { animation-delay: 0.1s; }
+.letter:nth-child(3) { animation-delay: 0.2s; }
+.letter:nth-child(4) { animation-delay: 0.3s; }
+.letter:nth-child(5) { animation-delay: 0.4s; }
+.letter:nth-child(6) { animation-delay: 0.5s; }
+.letter:nth-child(7) { animation-delay: 0.6s; }
+
+@keyframes bounceLetters {
+  to { transform: scale(1.2) translateY(-20px); filter: hue-rotate(45deg); }
+}
+
+.loading-bar-container {
+  width: 300px;
+  height: 4px;
+  background: #222;
+  margin-top: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.loading-bar-progress {
+  width: 0%;
+  height: 100%;
+  background: var(--neon-red);
+  box-shadow: 0 0 15px var(--neon-red);
+  animation: fillProgress 3s forwards;
+}
+
+@keyframes fillProgress { to { width: 100%; } }
+
+/* --- MAIN AUTH WRAPPER --- */
+.auth-master-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--cyber-black);
+  font-family: 'Orbitron', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Floating Cyber Particles */
+.cyber-bg span {
+  position: absolute;
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: var(--dark-red);
+  animation: float 25s linear infinite;
+  opacity: 0.2;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 1; border-radius: 0; }
+  100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; border-radius: 50%; }
+}
+
+/* --- GLASS LOGIN CARD --- */
+.glass-login-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(15px);
+  padding: 50px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  position: relative;
+}
+
+.neon-text {
+  color: #fff;
+  font-size: 3rem;
+  letter-spacing: 5px;
+  text-shadow: 0 0 10px var(--neon-red), 0 0 20px var(--neon-red);
+}
+
+.neon-text span { color: var(--neon-red); }
+
+.tagline { color: #aaa; font-size: 0.8rem; margin-bottom: 30px; }
+
+/* Cyber Buttons */
+.cyber-btn {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: none;
+  background: #111;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%);
+  transition: 0.3s;
+}
+
+.btn-primary { border-left: 5px solid var(--neon-red); }
+.btn-primary:hover { background: var(--neon-red); box-shadow: 0 0 20px var(--neon-red); }
+
+/* Input Styling */
+.input-box {
+  position: relative;
+  margin: 20px 0;
+}
+
+.input-box input {
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 2px solid #333;
+  padding: 10px 0;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-box label {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  color: #666;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+  top: -15px;
+  font-size: 0.8rem;
+  color: var(--neon-red);
+}
+
+.login-trigger {
+  width: 100%;
+  padding: 15px;
+  background: var(--dark-red);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #666;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.back-link:hover { color: #fff; }
+
+/* Animations */
+.anim-pop-in { animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+@keyframes popIn { from { transform: scale(0.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.glass-login-card h2  {
+  color: white;
+}
+.login-title {
+  color: #fff;          /* white */
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+}

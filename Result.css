@@ -1,0 +1,112 @@
+.result-page {
+  padding: 50px 20px;
+  background: #fdfdfd;
+  min-height: 100vh;
+}
+
+.result-summary {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.result-summary h1 {
+  color: #000;
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.final-score-circle {
+  width: 180px;
+  height: 180px;
+  border: 10px solid #991d20;
+  border-radius: 50%;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.final-score-circle span {
+  font-size: 3.5rem;
+  color: #991d20;
+}
+
+/* Subject Sections */
+.sub-review-section {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.sub-header-bar {
+  background: #991d20;
+  color: #fff;
+  padding: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+/* Review Cards */
+.review-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-left: 8px solid #ccc;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.review-card.correct {
+  border-left-color: #28a745; /* Green for success */
+}
+
+.review-card.incorrect {
+  border-left-color: #991d20; /* Red for failure */
+}
+
+.q-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.ans-details p {
+  margin: 5px 0;
+}
+
+.u-ans {
+  font-weight: bold;
+}
+
+.incorrect .u-ans {
+  color: #991d20;
+  text-decoration: line-through;
+}
+
+.correct .u-ans, .c-ans {
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Print Button */
+.print-btn {
+  display: block;
+  margin: 50px auto;
+  padding: 15px 40px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.print-btn:hover {
+  background: #333;
+}
+
+@media print {
+  .print-btn { display: none; }
+}
